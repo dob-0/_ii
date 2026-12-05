@@ -16,7 +16,7 @@ di.iiii platform (dob-0/di.iiii)   ← spatial editor platform
             └── _ii (this repo)          ← live visual engine for br_id_ge shows
 ```
 
-`_ii` is the **visual performance layer** for br_id_ge events. Its `config.json` is event-specific (currently: MUTATION 2 @ Hayfilm). It runs as systemd services on a dedicated Debian machine (TTY1 for visuals, tmux `ii` session for controller, port 7777 for web portal).
+`_ii` is the **visual performance layer** for br_id_ge events. Its `config.json` is event-specific (currently: MUTATION 2 @ the venue). It runs as systemd services on a dedicated Debian machine (TTY1 for visuals, tmux `ii` session for controller, port 7777 for web portal).
 
 ## Start Here
 
